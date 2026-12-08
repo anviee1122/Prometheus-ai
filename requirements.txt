@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+groq
+httpx
+z3-solver
+pypdf
+python-multipart
+
+sympy
+scikit-learn
+
+scipy
+networkx
+statsmodels
