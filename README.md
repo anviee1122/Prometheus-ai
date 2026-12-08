@@ -1,3 +1,5 @@
+﻿![Prometheus Nexus](assets/banner.png)
+
 # Prometheus Nexus V11.0
 
 **Discover. Reason. Validate. Innovate.**
@@ -170,3 +172,4 @@ Potential applications include literature exploration, engineering education, pr
 Developed as an engineering research project by [anviee1122](https://github.com/anviee1122).
 
 No license is specified here. Public availability alone does not grant an open-source license; a license should be selected explicitly by the repository owner.
+
